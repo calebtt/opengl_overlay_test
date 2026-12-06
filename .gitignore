@@ -1,3 +1,21 @@
 /.vs
 /ConsoleApplication5/x64
 /x64
+
+# Visual Studio user settings and build junk
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pdb
+*.opendb
+*.VC.db
+*.VC.opendb
+*.ncb
+*.sdf
+*.opensdf
+*.aps
+*.ipch
+*.wsuo
